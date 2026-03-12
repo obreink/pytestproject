@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="A DevOps portfolio website showcasing responsive design and deployment practices.">
+    <meta name="keywords" content="HTML, DevOps, JavaScript, Web Development">
+    <meta name="author" content="Obrein Kachiri:D00294404">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Project</title>
+
+    <!-- Correct Flask static CSS link -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+    
+   
+    {% include "footer.html" %}
+
+
+<header class="cloud-header">
+    <h1>Obrein Kachiri | DevOps & SysOps Engineer</h1>
+    <p>Automation • Cloud • CI/CD</p>
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">Home Page</a></li>
+            <li><a href="{{ url_for('contact') }}">Sign Up</a></li>
+            <li><a href="{{ url_for('blog') }}" target="_blank">Cloud</a></li>
+            <li><a href="{{ url_for('about') }}" target="_blank">DevOps Services</a></li>
+            <li><a href="{{ url_for('services') }}" target="_blank">CI/CD</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hie, my name is Obrein Kachiri, a DevOps and SysOps engineer with a strong emphasis on automation,
+        containerization, and scalable infrastructure. My area of specialization is in building and deploying
+        container applications with Docker and Docker Compose, services with Nginx, and developing responsive
+        web solutions using HTML5, CSS, and client-side validation techniques.
+    </p>
+    <ul>
+        <li>🐳 Docker & Compose</li>
+        <li>⚙️ CI/CD Pipelines</li>
+        <li>🌐 Nginx & Flask Apps</li>
+    </ul>
+</section>
+
+<div class="card-container">
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/devopp.jpg') }}" alt="DevOps">
+        <div class="card-content">
+            <h3>What is DevOps?</h3>
+            <p>
+                DevOps is a software development methodology that combines development (Dev) and operations (Ops)
+                to streamline the delivery of high-quality applications and services. It emphasizes collaboration,
+                automation, and integration between traditionally siloed teams.
+            </p>
+            <button>Learn More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/tools.jpg') }}" alt="DevSecOps">
+        <div class="card-content">
+            <h3>Tools used in DevOps</h3>
+            <p><strong>Container Management:</strong> Docker enables developers to package and run applications in portable environments.</p>
+            <p><strong>Automation Tools:</strong> Jenkins automates testing, building, and deployment pipelines.</p>
+            <button>Learn more</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/kubernates.jpg') }}" alt="Kubernetes">
+        <div class="card-content">
+            <h3>Testing in DevOps</h3>
+            <p><strong>Types of Testing</strong></p>
+            <ul>
+                <li>Unit Testing</li>
+                <li>Integration Testing</li>
+                <li>Functional Testing</li>
+                <li>Performance Testing</li>
+            </ul>
+            <button>Learn more</button>
+        </div>
+    </div>
+
+</div>
+
+<section id="skills">
+    <h2>Skills Associated with DevOps</h2>
+    <ul>
+        <li>CI/CD with GitHub Actions</li>
+        <li>Containerization with Docker</li>
+        <li>Cloud platforms: AWS, Azure, Google</li>
+        <li>Linux server administration</li>
+        <li>Scripting & automation using PowerShell</li>
+    </ul>
+</section>
+
+<section id="documentation">
+    <h2>Documentation & Tutorials</h2>
+    <p>Deploying a Flask App with Docker Compose</p>
+    <ul>
+        <li>Install Docker Desktop & Docker Compose</li>
+        <li>Basic knowledge of Python, Flask, and Nginx</li>
+        <li>Understanding YAML configuration</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>To get in touch</p>
+
+    <div class="contact-details">
+        <p><strong>Phone:</strong> +353 899 440 342</p>
+        <p><strong>Email:</strong> obreinkachiri@gmail.com</p>
+        <p><strong>Business Hours:</strong> Mon–Fri, 9:00 AM – 5:00 PM</p>
+    </div>
+
+    <div class="social-media">
+        <p>Follow me on:</p>
+        <ul>
+            <li><a href="https://facebook.com/">Facebook</a></li>
+            <li><a href="https://twitter.com/">Twitter</a></li>
+            <li><a href="https://linkedin.com/company/">LinkedIn</a></li>
+            <li><a href="https://github.com/obrein">GitHub</a></li>
+        </ul>
+    </div>
+</section>
+
+{% include "footer.html" %}
+
+</body>
+</html>

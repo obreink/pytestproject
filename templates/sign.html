@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="Sign in page">
+  <meta name="author" content="Obrein Kachiri:D00294404">
+  <title>SysOps Contact Form</title>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+</head>
+<body>
+  
+   <header>
+    <h1>Register Your Account</h1>
+    <nav>
+      <ul>
+	  
+      <li><a href="index.html"target="_blank">Home Page</a></li>
+      <li><a href="sign.html"target="_blank">Sign Up</a></li>
+      <li><a href="cloud.html" target="_blank">Cloud</a></li>
+      <li><a href="jenkin.html" target="_blank">Dev Opps Services</a></li>
+      <li><a href="cont.html" target="_blank">CI/CD</a></li>
+    
+      </ul>
+    </nav>
+  </header>
+  
+
+  <div class="form-container">
+    <h2>Sign Up</h2>
+    <form id="registeruser">
+
+      <label for="firstname">Enter Name:</label>
+      <input type="text" id="firstname" name="firstname" required>
+
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="1234567890" required>
+
+      <label for="password">Create Password:</label>
+      <input type="password" id="password" name="password" required>
+
+      <label for="confirmPassword">Confirm Password:</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" required>
+
+      <label for="birthday">Date of Birth:</label>
+      <input type="date" id="birthday" name="birthday">
+
+      <label for="role">Role:</label>
+      <select id="role" name="role" required>
+        <option value="">Select your role</option>
+        <option value="sysadmin">System Administrator</option>
+        <option value="developer">Software Developer</option>
+        <option value="security">Security Specialist</option>
+        <option value="testing">Testing Engineer</option>
+      </select>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Already have an acccount</button>
+    </form>
+
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="loginUser">Username:</label>
+      <input type="text" id="loginUser" name="loginUser" required>
+
+      <label for="loginPass">Password:</label>
+      <input type="password" id="loginPass" name="loginPass" required>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+
+  <script src="js/script.js"></script>
+  
+  
+ <footer>
+    <p>&copy; 2025 Obrein DevOps Portfolio. All rights reserved.</p>
+  </footer>
+
+  
+  
+  
+  
+</body>
+</html>
